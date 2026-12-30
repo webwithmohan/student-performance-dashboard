@@ -1,3 +1,7 @@
+<<<<<<< HEAD
+# student-performance-dashboard
+A React-based Student Performance Dashboard for managing student records, tracking attendance, analyzing academic performance, and generating reports with interactive charts and analytics.
+=======
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +18,4 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+>>>>>>> 8c0ed9b4e2c1efdd42dbb94d85b5af924a67bd80
