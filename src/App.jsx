@@ -1,16 +1,14 @@
-import { useState } from 'react'
-import Navbar from './components/Navbar'
-
+import { Navigate, Route, Routes } from 'react-router-dom'
+import LoginPage from './pages/LoginPage.jsx'
 
 function App() {
-  return(<>
-  <Navbar />
-  </>)
+  return (
+    <Routes>
+      <Route path="/" element={<LoginPage />} />
 
+     
+    </Routes>
+  )
 }
-  
-      
-       
 
-   
 export default App
